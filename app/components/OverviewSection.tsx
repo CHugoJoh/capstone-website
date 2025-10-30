@@ -1,5 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import PersonaSection from "./persona-section-with-images";
 
 export default function OverviewSection() {
   return (
@@ -28,7 +29,7 @@ export default function OverviewSection() {
           </div>
         </CardContent>
       </Card>
-
+      <PersonaSection />
       {/* Problem Statement */}
       <Card className="border-gray-800 shadow-sm">
         <CardHeader className="pb-6">
